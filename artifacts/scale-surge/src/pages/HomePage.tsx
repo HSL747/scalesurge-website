@@ -29,7 +29,6 @@ export function HomePage() {
           </div>
           <CallFlowVisual />
         </div>
-        <div className="surge-container hero-bottom"><span>HAMPSHIRE, UK</span><span>Two practical services. One less thing to think about.</span><span>01 — MISSED CALLS / 02 — REVIEWS</span></div>
       </section>
 
       <section className="work-section work-section--inverted" id="how-it-works">
