@@ -15,7 +15,7 @@
 .surge-kicker { display: flex; align-items: center; gap: 9px; color: var(--surge-indigo); font-size: 13px; line-height: 1.5; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; }
 .surge-kicker > span { width: 6px; height: 6px; background: currentColor; }
 .hero-copy h1 { font-size: clamp(40px, 4vw, 61px); line-height: 1.09; letter-spacing: -.052em; font-weight: 600; margin: 24px 0; }
-.hero-copy h1 > span { color: var(--surge-indigo); }
+.hero-copy h1 > span { color: var(--surge-indigo); font-size: .88em; }
 .hero-summary { max-width: 470px; font-size: 17px; line-height: 1.75; color: var(--surge-copy); }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 23px; margin-top: 32px; }
 .surge-button { min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 18px; padding: 13px 21px; border-radius: 5px; background: #7960e8; color: #fff; font-size: 15px; font-weight: 600; transition: background .2s, transform .2s; }
