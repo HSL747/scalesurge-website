@@ -1,0 +1,1 @@
+- [Agreement visibility](agreement-visibility.md) — keep the client agreement available by direct URL for Google Forms, but do not link it from the public site.

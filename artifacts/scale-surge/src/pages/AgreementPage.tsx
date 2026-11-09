@@ -1,16 +1,16 @@
 export function AgreementPage() {
   return (
     <div className="flex flex-col w-full pb-24">
-      <div className="pt-24 pb-12 px-4 border-b border-border bg-card">
-        <div className="container mx-auto max-w-3xl">
-          <p className="text-sm text-muted-foreground uppercase tracking-widest font-semibold mb-3">Scale Surge</p>
-          <h1 className="text-3xl md:text-5xl font-bold tracking-tight mb-4">Client Services Agreement</h1>
-          <p className="text-muted-foreground">Free Trial and Monthly Subscription · Version 1 – 21/06/2026</p>
+      <div className="bg-[#efe5d4] px-5 pb-12 pt-16 md:px-10 md:pt-20">
+        <div className="mx-auto max-w-3xl">
+          <p className="eyebrow mb-4">Scale Surge · Service terms</p>
+          <h1 className="display-title mb-5 text-4xl md:text-6xl">Client Services Agreement</h1>
+          <p className="text-sm text-muted-foreground">Free Trial and Monthly Subscription · Version 1 – 21/06/2026</p>
         </div>
       </div>
 
-      <div className="container mx-auto max-w-3xl px-4 py-16">
-        <div className="prose prose-invert prose-sm max-w-none space-y-10 text-foreground leading-relaxed">
+      <div className="mx-auto max-w-3xl px-5 py-12 md:px-10 md:py-16">
+        <div className="agreement-copy prose prose-sm max-w-none space-y-10 leading-relaxed">
 
           <p className="text-muted-foreground">
             This Agreement sets out the terms on which Scale Surge (the "Provider", "we", "us") provides its automated messaging service to the business named below (the "Client", "you"). It applies to both the free trial and any paid subscription. Please read it carefully. By signing this Agreement, or by activating or using the Service, you agree to be bound by these terms.

@@ -1,8 +1,7 @@
 import { Link, useLocation } from "wouter";
-import { Menu, X } from "lucide-react";
-import { useState } from "react";
+import { Menu, X, ArrowUpRight } from "lucide-react";
+import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
-import { motion, AnimatePresence } from "framer-motion";
 const logoSvg = `${import.meta.env.BASE_URL}logo.svg`;
 
 const navLinks = [
@@ -15,82 +14,52 @@ const navLinks = [
 export function Navbar() {
   const [location] = useLocation();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  useEffect(() => setIsMobileMenuOpen(false), [location]);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-md">
-      <div className="container mx-auto px-4 md:px-6 flex h-20 items-center justify-between">
-        <Link href="/" className="flex items-center gap-2.5 transition-opacity hover:opacity-80">
-          <img src={logoSvg} alt="" className="h-10 w-auto" />
-          <span className="font-bold text-xl tracking-tight text-foreground">Scale Surge</span>
+    <header className="sticky top-0 z-50 border-b border-white/15 bg-[#183e43] text-[#f5f1e8] backdrop-blur-sm">
+      <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 md:px-10">
+        <Link href="/" aria-label="Scale Surge home" className="group flex items-center gap-3">
+          <img src={logoSvg} alt="" className="h-9 w-auto" />
+          <span className="text-[1.05rem] font-bold tracking-[-.04em]">Scale Surge</span>
+          <span className="hidden border-l border-white/20 pl-3 text-[.66rem] font-semibold uppercase tracking-[.13em] text-white/60 sm:inline">Hampshire</span>
         </Link>
 
-        {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav aria-label="Main navigation" className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className={cn(
-                "text-sm font-medium transition-colors hover:text-primary",
-                location === link.href ? "text-primary" : "text-muted-foreground"
-              )}
-            >
+            <Link key={link.href} href={link.href} aria-current={location === link.href ? "page" : undefined}
+              className={cn("relative py-2 text-sm font-semibold transition-colors hover:text-[#f2a077] after:absolute after:bottom-0 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-[#f2a077] after:transition-transform hover:after:scale-x-100", location === link.href ? "text-[#f2a077] after:scale-x-100" : "text-white/70")}>
               {link.label}
             </Link>
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-4">
-          <Link href="/contact" className={cn("inline-flex h-10 items-center justify-center rounded-md bg-primary px-6 py-2 text-sm font-medium text-primary-foreground shadow hover:bg-primary/90 transition-colors")}>
-            Setup Now
-          </Link>
-        </div>
+        <Link href="/contact" className="hidden items-center gap-2 border border-white/30 px-4 py-2.5 text-sm font-bold transition-colors hover:bg-[#f5f1e8] hover:text-[#183e43] md:inline-flex">
+          Talk to Henry <ArrowUpRight className="h-4 w-4" />
+        </Link>
 
-        {/* Mobile Toggle */}
-        <button
-          className="md:hidden flex items-center justify-center h-10 w-10 text-muted-foreground hover:text-foreground"
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-        >
-          {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+        <button type="button" className="inline-flex h-11 w-11 items-center justify-center border border-white/30 md:hidden"
+          aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={isMobileMenuOpen} aria-controls="mobile-navigation"
+          onClick={() => setIsMobileMenuOpen((open) => !open)}>
+          {isMobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
-
-      {/* Mobile Menu */}
-      <AnimatePresence>
-        {isMobileMenuOpen && (
-          <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            className="md:hidden border-b border-border bg-background"
-          >
-            <div className="container mx-auto px-4 py-6 flex flex-col gap-4">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className={cn(
-                    "text-lg font-medium p-2 -mx-2 rounded-md transition-colors hover:bg-muted",
-                    location === link.href ? "text-primary bg-muted/50" : "text-foreground"
-                  )}
-                >
-                  {link.label}
-                </Link>
-              ))}
-              <div className="pt-4 border-t border-border">
-                <Link
-                  href="/contact"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className="inline-flex w-full h-12 items-center justify-center rounded-md bg-primary px-6 text-base font-medium text-primary-foreground shadow hover:bg-primary/90 transition-colors"
-                >
-                  Setup Now
-                </Link>
-              </div>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {isMobileMenuOpen && (
+        <nav id="mobile-navigation" aria-label="Mobile navigation" className="border-t border-white/15 bg-[#183e43] px-5 pb-6 pt-3 md:hidden">
+          {navLinks.map((link, index) => (
+            <Link key={link.href} href={link.href} aria-current={location === link.href ? "page" : undefined}
+              className={cn("flex items-center justify-between border-b border-white/10 py-4 text-lg font-semibold", location === link.href ? "text-[#f2a077]" : "text-[#f5f1e8]")}
+              onClick={() => setIsMobileMenuOpen(false)}>
+              <span><span className="mr-4 font-mono text-xs text-white/45">0{index + 1}</span>{link.label}</span>
+              <ArrowUpRight className="h-4 w-4" />
+            </Link>
+          ))}
+          <Link href="/contact" className="mt-5 flex items-center justify-center gap-2 bg-primary px-5 py-3 font-bold text-primary-foreground" onClick={() => setIsMobileMenuOpen(false)}>
+            Talk to Henry <ArrowUpRight className="h-4 w-4" />
+          </Link>
+        </nav>
+      )}
     </header>
   );
 }

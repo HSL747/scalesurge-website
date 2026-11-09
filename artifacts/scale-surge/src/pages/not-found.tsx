@@ -1,21 +1,18 @@
-import { Card, CardContent } from "@/components/ui/card";
-import { AlertCircle } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { Link } from "wouter";
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-gray-50">
-      <Card className="w-full max-w-md mx-4">
-        <CardContent className="pt-6">
-          <div className="flex mb-4 gap-2">
-            <AlertCircle className="h-8 w-8 text-red-500" />
-            <h1 className="text-2xl font-bold text-gray-900">404 Page Not Found</h1>
-          </div>
-
-          <p className="mt-4 text-sm text-gray-600">
-            Did you forget to add the page to the router?
-          </p>
-        </CardContent>
-      </Card>
+    <div className="flex min-h-[65dvh] items-center bg-[#efe5d4] px-5 py-20">
+      <div className="mx-auto w-full max-w-7xl">
+        <p className="eyebrow">404 · Wrong turn</p>
+        <h1 className="display-title mt-5 max-w-3xl text-6xl md:text-8xl">This page<br />isn’t on the map.</h1>
+        <p className="mt-6 max-w-lg text-lg leading-7 text-muted-foreground">The address may have changed or the page may no longer be here. Let’s get you back to the useful stuff.</p>
+        <div className="mt-8 flex flex-wrap gap-6">
+          <Link href="/" className="inline-flex items-center gap-2 bg-[#183e43] px-5 py-3 font-bold text-[#f5f1e8]"><ArrowLeft className="h-4 w-4" />Back home</Link>
+          <Link href="/contact" className="inline-flex items-center gap-2 border-b border-primary font-bold text-primary">Contact us <ArrowRight className="h-4 w-4" /></Link>
+        </div>
+      </div>
     </div>
   );
 }
