@@ -52,7 +52,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="review-section">
+      <section className="review-section review-section--inverted">
         <div className="surge-container review-layout">
           <div className="review-copy"><p className="surge-kicker">02 / Review Requests</p><h2>Make leaving<br />a review simple.</h2><p>After a job, text your customer’s number to your Scale Surge line. They receive your chosen message and review link, making the next step clear while the work is fresh.</p><Link href="/services" className="surge-text-link" data-testid="link-home-reviews">See how reviews work <ArrowRight size={16} /></Link></div>
           <div className="review-graphic" aria-label="Review request process illustration">
