@@ -73,7 +73,7 @@
 .call-stages button.active:first-child::before { background: var(--surge-coral); }
 .call-stages button.active:nth-child(n+3)::before { background: var(--surge-cyan); }
 .stage-topline { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 3px; }
-.stage-number { font-size: 14px; font-family: var(--app-font-mono); color: #a3abbe; }
+.stage-number { font-size: 30px; line-height: 1; font-weight: 700; font-family: var(--app-font-sans); color: #f4f5f9; font-variant-numeric: lining-nums tabular-nums; }
 .stage-title { font-size: 16px; font-weight: 600; color: #f0f1f6; }
 
 .work-section { padding-block: 85px; border-top: 1px solid #22242e; background: #11131a; scroll-margin-top: 90px; }

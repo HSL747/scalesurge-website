@@ -51,7 +51,7 @@ export function CallFlowVisual() {
       <div className="call-stages">
         {stages.map((item, index) => (
           <button key={item.title} type="button" className={stage === index ? "active" : ""} onClick={() => { setStage(index); setPlaying(false); }} aria-pressed={stage === index} aria-label={item.title} data-testid={`button-demo-stage-${index}`}>
-            <span className="stage-topline"><ServiceMark kind={item.mark} /><span className="stage-number">0{index + 1}</span></span>
+            <span className="stage-topline"><ServiceMark kind={item.mark} /><span className="stage-number">{index + 1}</span></span>
             <span className="stage-title">{item.title}</span>
           </button>
         ))}
