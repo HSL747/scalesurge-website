@@ -41,11 +41,19 @@ export function HomePage() {
             <p className="surge-kicker">01 / Missed Call Text Back</p>
             <h2>A missed call<br />gets a next step.</h2>
             <p>An unanswered enquiry can mean a lost job. Give the caller a way to tell you what they need before they try the next number—without stopping the work in front of you.</p>
-            <div className="compact-flow">
-              <span><span className="setup-number">01</span><strong>Keep your number</strong></span><ArrowRight size={17} />
-              <span><span className="setup-number">02</span><strong>Choose your text</strong></span><ArrowRight size={17} />
-              <span><span className="setup-number">03</span><strong>We set it up</strong></span>
-            </div>
+            <ol className="compact-flow" aria-label="Your three setup steps">
+              <li>
+                <div className="setup-panel"><span className="setup-number">01</span><strong>Keep your number</strong></div>
+                <ArrowRight className="setup-connector" size={20} aria-hidden="true" />
+              </li>
+              <li>
+                <div className="setup-panel"><span className="setup-number">02</span><strong>Choose your text</strong></div>
+                <ArrowRight className="setup-connector" size={20} aria-hidden="true" />
+              </li>
+              <li>
+                <div className="setup-panel"><span className="setup-number">03</span><strong>We set it up</strong></div>
+              </li>
+            </ol>
             <div className="detail-pair"><span>One follow-up after two hours</span><span>STOP opt-out respected</span></div>
             <Link href="/services" className="surge-text-link" data-testid="link-home-service-details">Explore the service <ArrowRight size={16} /></Link>
           </div>
