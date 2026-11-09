@@ -3,10 +3,10 @@ import { ArrowDown, Check, Pause, Play } from "lucide-react";
 import { ServiceMark } from "@/components/ServiceMark";
 
 const stages = [
-  { title: "Call missed", detail: "Your phone rings first. If unanswered, the text-back starts.", mark: "missed" },
-  { title: "Text sent", detail: "The caller gets your message asking what they need.", mark: "sent" },
-  { title: "Customer replies", detail: "They reply by text with their enquiry.", mark: "reply" },
-  { title: "Over to you", detail: "Their reply is forwarded to your phone. Contact them when you’re free.", mark: "forward" },
+  { title: "Call missed", mark: "missed" },
+  { title: "Automatic text sent", mark: "sent" },
+  { title: "Customer replies", mark: "reply" },
+  { title: "Reply reaches your phone", mark: "forward" },
 ] as const;
 
 export function CallFlowVisual() {
@@ -30,7 +30,7 @@ export function CallFlowVisual() {
   return (
     <div className="call-visual" aria-label="Illustration of how missed-call text back works">
       <div className="call-visual-heading">
-        <span><span className="signal-dot" /> Missed-call text back</span>
+        <span><span className="signal-dot" /> Missed-call text back · Example</span>
         <button type="button" onClick={() => setPlaying((current) => !current)} aria-label={playing ? "Pause example animation" : "Play example animation"} data-testid="button-toggle-call-demo">
           {playing ? <Pause size={13} /> : <Play size={13} />}
         </button>
@@ -50,14 +50,12 @@ export function CallFlowVisual() {
       </div>
       <div className="call-stages">
         {stages.map((item, index) => (
-          <button key={item.title} type="button" className={stage === index ? "active" : ""} onClick={() => { setStage(index); setPlaying(false); }} aria-pressed={stage === index} aria-label={`${item.title}: ${item.detail}`} data-testid={`button-demo-stage-${index}`}>
+          <button key={item.title} type="button" className={stage === index ? "active" : ""} onClick={() => { setStage(index); setPlaying(false); }} aria-pressed={stage === index} aria-label={item.title} data-testid={`button-demo-stage-${index}`}>
             <span className="stage-topline"><ServiceMark kind={item.mark} /><span className="stage-number">0{index + 1}</span></span>
             <span className="stage-title">{item.title}</span>
-            <span className="stage-detail">{item.detail}</span>
           </button>
         ))}
       </div>
-      <p className="visual-caption">Illustrative example · You choose the message.</p>
     </div>
   );
 }
