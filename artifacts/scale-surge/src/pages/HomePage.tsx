@@ -32,7 +32,7 @@ export function HomePage() {
         <div className="surge-container hero-bottom"><span>HAMPSHIRE, UK</span><span>Two practical services. One less thing to think about.</span><span>01 — MISSED CALLS / 02 — REVIEWS</span></div>
       </section>
 
-      <section className="work-section" id="how-it-works">
+      <section className="work-section work-section--inverted" id="how-it-works">
         <div className="surge-container work-layout">
           <div className="trade-image">
             <img src={`${import.meta.env.BASE_URL}images/trades-on-site.jpg`} alt="Tradespeople working together on a building site" loading="lazy" />
@@ -52,7 +52,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="review-section review-section--inverted">
+      <section className="review-section">
         <div className="surge-container review-layout">
           <div className="review-copy"><p className="surge-kicker">02 / Review Requests</p><h2>Make leaving<br />a review simple.</h2><p>After a job, text your customer’s number to your Scale Surge line. They receive your chosen message and review link, making the next step clear while the work is fresh.</p><Link href="/services" className="surge-text-link" data-testid="link-home-reviews">See how reviews work <ArrowRight size={16} /></Link></div>
           <div className="review-graphic" aria-label="Review request process illustration">

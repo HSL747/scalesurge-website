@@ -5,6 +5,10 @@ description: The user's clarified direction after rejecting a light, editorial r
 
 Scale Surge should stay dark, modern, sleek and professional. Use subtle dark section-color variations, not white or light backgrounds. Favor real imagery and clear visual explanations of the service over repeated text. Avoid a lighthearted type style and layouts made entirely of separate rounded boxes.
 
+An isolated purple-blue section with dark text and accents is an accepted exception to the dark backgrounds. Preserve its existing imagery and formatting rather than redesigning the content to accommodate the colour change.
+
+**Why:** The user liked the visual idea of the colour inversion as a way to separate sections, while asking to keep the image and formatting unchanged.
+
 **Why:** The user said the light redesign looked less AI-generated but was worse than the earlier dark site, and clarified that they wanted a restrained evolution rather than a drastic change.
 
 **How to apply:** Keep this direction when revising the site. Explain the service visually, keep necessary copy concise, and preserve a professional dark identity.
