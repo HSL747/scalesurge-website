@@ -19,7 +19,7 @@ export function HomePage() {
         <div className="surge-container hero-layout">
           <div className="hero-copy">
             <p className="surge-kicker"><span /> Built for busy trades</p>
-            <h1>Missed call equals lost work.<br /><span>We text back missed callers instantly, turning them into booked jobs.</span></h1>
+            <h1>Missed call = lost work<br /><span>We text back missed callers instantly, turning them into booked jobs.</span></h1>
             <p className="hero-summary">When a customer cannot reach you, they may try another business. Scale Surge sends a useful text, invites them to leave their enquiry, then forwards their reply to your phone.</p>
             <div className="hero-actions">
               <Link href="/contact" className="surge-button" data-testid="link-home-start">Try your first month free <ArrowRight size={17} /></Link>
