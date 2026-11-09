@@ -1,5 +1,6 @@
 import { ArrowRight, BarChart3, Bot, Clock3, Forward, MessageSquareText, Phone, RefreshCw, ShieldCheck, Star, Users, Zap } from "lucide-react";
 import { Link } from "wouter";
+import { ServiceMark } from "@/components/ServiceMark";
 
 const missedCallFeatures = [
   { icon: Phone, title: "Your phone rings first", desc: "Answer as normal. No text is sent if you pick up." },
@@ -26,9 +27,8 @@ function FeatureRows({ items }: { items: typeof missedCallFeatures }) {
     <div className="grid gap-x-10 md:grid-cols-2">
       {items.map((item, index) => (
         <div key={item.title} className="flex gap-4 border-t border-foreground/15 py-5">
-          <span className="mt-1 flex h-9 w-9 shrink-0 items-center justify-center bg-secondary text-primary"><item.icon className="h-4 w-4" /></span>
+          <span className="service-feature-number">0{index + 1}</span>
           <div><p className="font-sans font-bold">{item.title}</p><p className="mt-1 text-sm leading-6 text-muted-foreground">{item.desc}</p></div>
-          <span className="ml-auto hidden font-mono text-[.65rem] text-muted-foreground/70 sm:block">0{index + 1}</span>
         </div>
       ))}
     </div>
@@ -51,7 +51,7 @@ export function ServicesPage() {
 
       <section className="bg-background">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 py-16 md:grid-cols-[.45fr_1.55fr] md:px-10 md:py-24">
-          <div className="md:sticky md:top-28 md:self-start"><span className="font-mono text-sm text-primary">01 / AVAILABLE NOW</span><div className="mt-6 flex h-14 w-14 items-center justify-center bg-[#183e43] text-[#f5f1e8]"><PhoneMissedIcon /></div></div>
+          <div className="md:sticky md:top-28 md:self-start"><span className="font-mono text-sm text-primary">01 / AVAILABLE NOW</span><div className="mt-6"><ServiceMark kind="missed" /></div></div>
           <div>
             <h2 className="display-title text-4xl md:text-6xl">Missed Call<br className="hidden md:block" /> Text Back</h2>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-muted-foreground">If you can’t answer, your caller gets a text. Their reply comes straight to your phone.</p>
@@ -66,7 +66,7 @@ export function ServicesPage() {
 
       <section className="bg-[#15141e]">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 py-16 md:grid-cols-[.45fr_1.55fr] md:px-10 md:py-24">
-          <div className="md:sticky md:top-28 md:self-start"><span className="font-mono text-sm text-accent">02 / AVAILABLE NOW</span><div className="mt-6 flex h-14 w-14 items-center justify-center bg-[#e8c89e] text-[#183e43]"><Star className="h-6 w-6" /></div></div>
+          <div className="md:sticky md:top-28 md:self-start"><span className="font-mono text-sm text-accent">02 / AVAILABLE NOW</span><div className="mt-6"><ServiceMark kind="review" /></div></div>
           <div>
             <h2 className="display-title text-4xl md:text-6xl">Review Request<br className="hidden md:block" /> System</h2>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-muted-foreground">Job finished? Text your customer’s number to your Scale Surge line. Their review request goes out automatically.</p>

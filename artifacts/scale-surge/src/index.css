@@ -161,6 +161,15 @@
 .section-rule { border-top: 1px solid hsl(var(--foreground) / .18); }
 .text-link { text-decoration: underline; text-decoration-color: hsl(var(--primary) / .55); text-underline-offset: .25em; }
 .text-link:hover { text-decoration-color: currentColor; }
+/* One shared supporting-text scale, including graphics and non-home routes. */
+.eyebrow { font-size: 13px; letter-spacing: .1em; }
+.page-shell .text-xs, .page-shell .text-\[\.65rem\], .page-shell .text-\[\.66rem\] { font-size: 14px; line-height: 1.6; }
+.page-shell .text-sm { font-size: 16px; }
+header .text-xs { font-size: 14px; }
+header .text-\[\.66rem\] { font-size: 13px; }
+footer .text-xs { font-size: 14px; line-height: 1.6; }
+footer .eyebrow { font-size: 13px; }
+.service-feature-number { font: 500 18px/1.5 var(--app-font-mono); color: hsl(var(--primary)); padding-top: 3px; flex: 0 0 32px; }
 .agreement-copy {
   --tw-prose-body: hsl(224 13% 68%);
   --tw-prose-headings: hsl(225 25% 96%);
