@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -67,7 +67,8 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
-:root {
+:root, .dark {
+  color-scheme: dark;
   --button-outline: rgba(255,255,255, .10);
   --badge-outline: rgba(255,255,255, .05);
 
@@ -76,36 +77,36 @@
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
 
-  /* Field-notes palette: chalk, deep tide, and warm signal orange */
-  --background: 42 35% 94%;
-  --foreground: 203 28% 17%;
+  /* Charcoal base with restrained indigo and cool supporting tones. */
+  --background: 230 19% 6%;
+  --foreground: 225 25% 96%;
 
-  --card: 43 34% 97%;
-  --card-foreground: 203 28% 17%;
-  --card-border: 38 19% 82%;
+  --card: 230 20% 10%;
+  --card-foreground: 225 25% 96%;
+  --card-border: 230 17% 19%;
 
-  --popover: 43 34% 97%;
-  --popover-foreground: 203 28% 17%;
-  --popover-border: 38 19% 82%;
+  --popover: 230 20% 10%;
+  --popover-foreground: 225 25% 96%;
+  --popover-border: 230 17% 19%;
 
-  --primary: 18 76% 48%;
-  --primary-foreground: 42 35% 97%;
+  --primary: 252 70% 66%;
+  --primary-foreground: 0 0% 100%;
 
-  --secondary: 188 24% 84%;
-  --secondary-foreground: 203 30% 18%;
+  --secondary: 230 17% 15%;
+  --secondary-foreground: 225 25% 96%;
 
-  --muted: 39 21% 88%;
-  --muted-foreground: 202 12% 42%;
+  --muted: 230 17% 15%;
+  --muted-foreground: 224 13% 63%;
 
-  --accent: 188 28% 33%;
-  --accent-foreground: 43 35% 96%;
+  --accent: 164 19% 65%;
+  --accent-foreground: 230 19% 6%;
 
   --destructive: 0 62% 46%;
   --destructive-foreground: 42 35% 97%;
 
-  --border: 38 19% 79%;
-  --input: 38 19% 79%;
-  --ring: 18 76% 48%;
+  --border: 230 17% 19%;
+  --input: 230 17% 22%;
+  --ring: 252 70% 66%;
 
   --sidebar: 188 28% 33%;
   --sidebar-foreground: 43 35% 96%;
@@ -122,8 +123,8 @@
   --chart-4: 202 28% 54%;
   --chart-5: 42 30% 68%;
 
-  --app-font-sans: 'DM Sans', sans-serif;
-  --app-font-serif: 'Fraunces', Georgia, serif;
+  --app-font-sans: 'Inter', sans-serif;
+  --app-font-serif: 'Inter', sans-serif;
   --app-font-mono: Menlo, monospace;
   
   --radius: 0.35rem;
@@ -139,38 +140,6 @@
   --spacing: 0.25rem;
 }
 
-.dark {
-  --background: 203 28% 13%;
-  --foreground: 42 35% 94%;
-  --card: 202 24% 17%;
-  --card-foreground: 42 35% 94%;
-  --card-border: 202 18% 25%;
-  --popover: 203 28% 13%;
-  --popover-foreground: 42 35% 94%;
-  --popover-border: 202 18% 25%;
-  --primary: 18 76% 58%;
-  --primary-foreground: 203 28% 13%;
-  --secondary: 188 22% 27%;
-  --secondary-foreground: 42 35% 94%;
-  --muted: 202 20% 22%;
-  --muted-foreground: 198 12% 69%;
-  --accent: 188 26% 43%;
-  --accent-foreground: 42 35% 96%;
-  --destructive: 0 62% 52%;
-  --destructive-foreground: 42 35% 96%;
-  --border: 202 18% 25%;
-  --input: 202 18% 25%;
-  --ring: 18 76% 58%;
-  --sidebar: 203 28% 13%;
-  --sidebar-foreground: 42 35% 94%;
-  --sidebar-border: 202 18% 25%;
-  --sidebar-primary: 18 76% 58%;
-  --sidebar-primary-foreground: 203 28% 13%;
-  --sidebar-accent: 202 20% 22%;
-  --sidebar-accent-foreground: 42 35% 94%;
-  --sidebar-ring: 18 76% 58%;
-}
-
 @layer base {
   * {
     @apply border-border;
@@ -180,7 +149,7 @@
     @apply font-sans antialiased bg-background text-foreground selection:bg-primary/30;
   }
   h1, h2, h3, h4 {
-    font-family: var(--app-font-serif);
+    font-family: var(--app-font-sans);
     font-weight: 600;
     letter-spacing: -0.035em;
   }
@@ -188,19 +157,19 @@
 
 .page-shell { overflow: hidden; }
 .eyebrow { color: hsl(var(--primary)); font-size: .72rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
-.display-title { font-family: var(--app-font-serif); letter-spacing: -.055em; line-height: .99; }
+.display-title { font-family: var(--app-font-sans); letter-spacing: -.045em; line-height: 1.1; }
 .section-rule { border-top: 1px solid hsl(var(--foreground) / .18); }
 .text-link { text-decoration: underline; text-decoration-color: hsl(var(--primary) / .55); text-underline-offset: .25em; }
 .text-link:hover { text-decoration-color: currentColor; }
 .agreement-copy {
-  --tw-prose-body: hsl(202 12% 36%);
-  --tw-prose-headings: hsl(203 28% 17%);
-  --tw-prose-bold: hsl(203 28% 17%);
-  --tw-prose-bullets: hsl(18 76% 48%);
-  --tw-prose-hr: hsl(38 19% 79%);
-  --tw-prose-links: hsl(18 76% 42%);
-  --tw-prose-quotes: hsl(203 28% 17%);
-  --tw-prose-quote-borders: hsl(18 76% 48%);
+  --tw-prose-body: hsl(224 13% 68%);
+  --tw-prose-headings: hsl(225 25% 96%);
+  --tw-prose-bold: hsl(225 25% 96%);
+  --tw-prose-bullets: hsl(252 70% 66%);
+  --tw-prose-hr: hsl(230 17% 22%);
+  --tw-prose-links: hsl(252 70% 76%);
+  --tw-prose-quotes: hsl(225 25% 96%);
+  --tw-prose-quote-borders: hsl(252 70% 66%);
 }
 .agreement-copy h2, .agreement-copy h3 { font-family: var(--app-font-sans); letter-spacing: -.025em; }
 .agreement-copy section { scroll-margin-top: 7rem; }

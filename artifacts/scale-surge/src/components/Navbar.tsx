@@ -17,7 +17,7 @@ export function Navbar() {
   useEffect(() => setIsMobileMenuOpen(false), [location]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/15 bg-[#183e43] text-[#f5f1e8] backdrop-blur-sm">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#0d0e13]/95 text-[#f4f5f9] backdrop-blur-md">
       <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 md:px-10">
         <Link href="/" aria-label="Scale Surge home" className="group flex items-center gap-3">
           <img src={logoSvg} alt="" className="h-9 w-auto" />
@@ -28,13 +28,13 @@ export function Navbar() {
         <nav aria-label="Main navigation" className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
             <Link key={link.href} href={link.href} aria-current={location === link.href ? "page" : undefined}
-              className={cn("relative py-2 text-sm font-semibold transition-colors hover:text-[#f2a077] after:absolute after:bottom-0 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-[#f2a077] after:transition-transform hover:after:scale-x-100", location === link.href ? "text-[#f2a077] after:scale-x-100" : "text-white/70")}>
+              className={cn("relative py-2 text-sm font-medium transition-colors hover:text-primary after:absolute after:bottom-0 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-primary after:transition-transform hover:after:scale-x-100", location === link.href ? "text-primary after:scale-x-100" : "text-white/60")}>
               {link.label}
             </Link>
           ))}
         </nav>
 
-        <Link href="/contact" className="hidden items-center gap-2 border border-white/30 px-4 py-2.5 text-sm font-bold transition-colors hover:bg-[#f5f1e8] hover:text-[#183e43] md:inline-flex">
+        <Link href="/contact" className="hidden items-center gap-2 rounded border border-white/20 px-4 py-2.5 text-xs font-semibold transition-colors hover:border-primary hover:text-primary md:inline-flex">
           Talk to Henry <ArrowUpRight className="h-4 w-4" />
         </Link>
 
@@ -46,10 +46,10 @@ export function Navbar() {
         </button>
       </div>
       {isMobileMenuOpen && (
-        <nav id="mobile-navigation" aria-label="Mobile navigation" className="border-t border-white/15 bg-[#183e43] px-5 pb-6 pt-3 md:hidden">
+        <nav id="mobile-navigation" aria-label="Mobile navigation" className="border-t border-white/15 bg-[#0d0e13] px-5 pb-6 pt-3 md:hidden">
           {navLinks.map((link, index) => (
             <Link key={link.href} href={link.href} aria-current={location === link.href ? "page" : undefined}
-              className={cn("flex items-center justify-between border-b border-white/10 py-4 text-lg font-semibold", location === link.href ? "text-[#f2a077]" : "text-[#f5f1e8]")}
+              className={cn("flex items-center justify-between border-b border-white/10 py-4 text-lg font-semibold", location === link.href ? "text-primary" : "text-foreground")}
               onClick={() => setIsMobileMenuOpen(false)}>
               <span><span className="mr-4 font-mono text-xs text-white/45">0{index + 1}</span>{link.label}</span>
               <ArrowUpRight className="h-4 w-4" />

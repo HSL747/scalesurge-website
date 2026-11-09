@@ -4,7 +4,7 @@ const logoSvg = `${import.meta.env.BASE_URL}logo.svg`;
 
 export function Footer() {
   return (
-    <footer className="bg-[#183e43] text-[#f5f1e8]">
+    <footer className="border-t border-white/10 bg-[#0b0c11] text-[#e5e7ee]">
       <div className="mx-auto max-w-7xl px-5 pb-7 pt-16 md:px-10 md:pt-20">
         <div className="grid gap-12 border-b border-white/20 pb-12 md:grid-cols-[1.4fr_.8fr_.8fr_1fr]">
           <div className="max-w-sm">

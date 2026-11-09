@@ -1,7 +1,7 @@
 export function AgreementPage() {
   return (
     <div className="flex flex-col w-full pb-24">
-      <div className="bg-[#efe5d4] px-5 pb-12 pt-16 md:px-10 md:pt-20">
+      <div className="bg-[#11131b] px-5 pb-12 pt-16 md:px-10 md:pt-20">
         <div className="mx-auto max-w-3xl">
           <p className="eyebrow mb-4">Scale Surge · Service terms</p>
           <h1 className="display-title mb-5 text-4xl md:text-6xl">Client Services Agreement</h1>

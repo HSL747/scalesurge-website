@@ -10,11 +10,11 @@ const values = [
 export function AboutPage() {
   return (
     <div className="page-shell">
-      <section className="bg-[#dce8e2]">
+      <section className="bg-[#11131b]">
         <div className="mx-auto max-w-7xl px-5 pb-16 pt-16 md:px-10 md:pb-24 md:pt-24">
           <p className="eyebrow">A local business, for local businesses</p>
           <h1 className="display-title mt-5 max-w-5xl text-5xl md:text-7xl">Built for Hampshire.<br /><span className="text-accent">Built for trades.</span></h1>
-          <p className="mt-8 max-w-2xl text-xl leading-8 text-[#455d5b]">We are not a tech company. We are a business growth company that happens to use tech.</p>
+          <p className="mt-8 max-w-2xl text-lg leading-8 text-muted-foreground">We are not a tech company. We are a business growth company that happens to use tech.</p>
           <div className="mt-10 flex items-center gap-3 text-sm font-semibold text-accent"><MapPin className="h-4 w-4" />Based in Winchester, Hampshire</div>
         </div>
       </section>
@@ -29,12 +29,12 @@ export function AboutPage() {
           </div>
         </div>
       </section>
-      <section className="bg-[#efe5d4]">
+      <section className="bg-[#15141e]">
         <div className="mx-auto grid max-w-7xl gap-14 px-5 py-16 md:grid-cols-2 md:px-10 md:py-24">
-          <div className="relative min-h-[280px] overflow-hidden bg-[#183e43] p-8 text-[#f5f1e8] md:min-h-[380px] md:p-12">
-            <div className="absolute bottom-0 right-0 h-48 w-48 translate-x-1/3 translate-y-1/3 rounded-full border border-[#f2a077]/30" />
-            <div className="absolute bottom-8 right-8 h-32 w-32 translate-x-1/2 translate-y-1/2 rounded-full border border-[#f2a077]/50" />
-            <p className="eyebrow !text-[#f2a077]">Local first</p><h2 className="display-title mt-5 max-w-sm text-4xl md:text-5xl">Good work, close to home.</h2>
+          <div className="relative isolate min-h-[280px] overflow-hidden bg-[#12141c] p-8 text-foreground md:min-h-[380px] md:p-12">
+            <img src={`${import.meta.env.BASE_URL}images/electrical-work.jpg`} alt="An electrician working carefully on site" loading="lazy" className="absolute inset-0 -z-20 h-full w-full object-cover brightness-50 saturate-50" />
+            <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#101218] to-transparent" />
+            <p className="eyebrow">Local first</p><h2 className="display-title mt-5 max-w-sm text-4xl md:text-5xl">Good work, close to home.</h2>
             <p className="relative mt-6 max-w-md leading-7 text-white/70">Based in Hampshire, we work primarily with local trades. We understand the local market, we speak your language, and we know what your customers expect when they search for a local tradesperson.</p>
           </div>
           <div className="self-center">
@@ -45,7 +45,7 @@ export function AboutPage() {
           </div>
         </div>
       </section>
-      <section className="bg-[#f8f5ed]">
+      <section className="bg-[#101218]">
         <div className="mx-auto max-w-7xl px-5 py-16 md:px-10 md:py-24">
           <div className="grid gap-8 border-t border-foreground/20 pt-8 md:grid-cols-[.55fr_1.45fr]">
             <div><p className="eyebrow">A person at the other end</p><h2 className="display-title mt-4 text-4xl md:text-5xl">Henry Lucas</h2><p className="mt-3 font-semibold text-primary">Founder, Scale Surge</p></div>

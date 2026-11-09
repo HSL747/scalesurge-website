@@ -3,7 +3,7 @@ import { Link } from "wouter";
 
 export default function NotFound() {
   return (
-    <div className="flex min-h-[65dvh] items-center bg-[#efe5d4] px-5 py-20">
+    <div className="flex min-h-[65dvh] items-center bg-[#11131b] px-5 py-20">
       <div className="mx-auto w-full max-w-7xl">
         <p className="eyebrow">404 · Wrong turn</p>
         <h1 className="display-title mt-5 max-w-3xl text-6xl md:text-8xl">This page<br />isn’t on the map.</h1>

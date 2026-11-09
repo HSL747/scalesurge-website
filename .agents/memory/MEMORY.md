@@ -1,1 +1,2 @@
 - [Agreement visibility](agreement-visibility.md) — keep the client agreement available by direct URL for Google Forms, but do not link it from the public site.
+- [Visual direction](scale-surge-visual-direction.md) — stay dark, sleek and professional; use real imagery, concise copy and subtle section variation.
