@@ -18,3 +18,9 @@ Keep text comfortably readable and consistent across sections; remove nonessenti
 **Why:** The user explicitly rejected tiny text, generic decorative graphics, and obvious captions such as “The phone rings / The work doesn’t stop.”
 
 **How to apply:** Audit graphics as well as body copy for readability. Use specific service explanations and avoid unsupported numerical claims about lost revenue or conversion.
+
+“Keep your number,” “Choose your text,” and “We set it up” are independent features, not sequential setup steps.
+
+**Why:** The user clarified that these benefits do not form an ordered process.
+
+**How to apply:** Present them as separate features without step numbers or connecting arrows.

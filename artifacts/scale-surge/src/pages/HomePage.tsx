@@ -41,19 +41,20 @@ export function HomePage() {
             <p className="surge-kicker">01 / Missed Call Text Back</p>
             <h2>A missed call<br />gets a next step.</h2>
             <p>An unanswered enquiry can mean a lost job. Give the caller a way to tell you what they need before they try the next number—without stopping the work in front of you.</p>
-            <ol className="compact-flow" aria-label="Your three setup steps">
+            <ul className="feature-highlights" aria-label="Included features">
               <li>
-                <div className="setup-panel"><span className="setup-number">01</span><strong>Keep your number</strong></div>
-                <ArrowRight className="setup-connector" size={20} aria-hidden="true" />
+                <svg className="feature-symbol" viewBox="0 0 36 36" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M14 6 10 30M26 6l-4 24M6 14h25M5 23h25" /><path d="M3 33h30" opacity=".35" /></svg>
+                <strong>Keep your number</strong>
               </li>
               <li>
-                <div className="setup-panel"><span className="setup-number">02</span><strong>Choose your text</strong></div>
-                <ArrowRight className="setup-connector" size={20} aria-hidden="true" />
+                <svg className="feature-symbol" viewBox="0 0 36 36" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M5 6h26v20H16L8 33v-7H5z" /><path d="M11 13h14M11 19h9" opacity=".6" /></svg>
+                <strong>Choose your text</strong>
               </li>
               <li>
-                <div className="setup-panel"><span className="setup-number">03</span><strong>We set it up</strong></div>
+                <svg className="feature-symbol" viewBox="0 0 36 36" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M5 10h8m7 0h11M5 26h15m7 0h4" opacity=".6" /><path d="M13 6h7v8h-7zM20 22h7v8h-7z" /></svg>
+                <strong>We set it up</strong>
               </li>
-            </ol>
+            </ul>
             <div className="detail-pair"><span>One follow-up after two hours</span><span>STOP opt-out respected</span></div>
             <Link href="/services" className="surge-text-link" data-testid="link-home-service-details">Explore the service <ArrowRight size={16} /></Link>
           </div>
