@@ -13,7 +13,7 @@ export function Footer() {
               <span className="text-xl font-bold tracking-tight">Scale Surge</span>
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-7 text-white/70">
-              Practical follow-up for Hampshire tradespeople—so a missed call does not have to mean a missed conversation.
+              Practical follow-up for Hampshire tradespeople, so a missed call does not have to mean a missed conversation.
             </p>
             <p className="mt-5 text-xs font-semibold uppercase tracking-[.15em] text-[#f2a077]">Winchester · Hampshire · UK</p>
           </div>

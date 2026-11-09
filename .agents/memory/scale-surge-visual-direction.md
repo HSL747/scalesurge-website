@@ -24,3 +24,9 @@ Keep text comfortably readable and consistent across sections; remove nonessenti
 **Why:** The user clarified that these benefits do not form an ordered process.
 
 **How to apply:** Present them as separate features without step numbers or connecting arrows.
+
+Do not use em dashes anywhere on the site.
+
+**Why:** The user asked for no em dashes whatsoever on the site.
+
+**How to apply:** Use commas, full stops, colons or parentheses as appropriate in all site copy, including metadata and the agreement.

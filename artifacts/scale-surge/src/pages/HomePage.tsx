@@ -39,7 +39,7 @@ export function HomePage() {
           <div className="work-copy">
             <p className="surge-kicker">01 / Missed Call Text Back</p>
             <h2>A missed call<br />gets a next step.</h2>
-            <p>An unanswered enquiry can mean a lost job. Give the caller a way to tell you what they need before they try the next number—without stopping the work in front of you.</p>
+            <p>An unanswered enquiry can mean a lost job. Give the caller a way to tell you what they need before they try the next number, without stopping the work in front of you.</p>
             <ul className="feature-highlights" aria-label="Included features">
               <li>
                 <svg className="feature-symbol" viewBox="0 0 36 36" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M14 6 10 30M26 6l-4 24M6 14h25M5 23h25" /><path d="M3 33h30" opacity=".35" /></svg>

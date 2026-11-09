@@ -19,8 +19,8 @@ export function AgreementPage() {
           <section>
             <h2 className="text-xl font-bold mb-4 pb-2 border-b border-border">Parties</h2>
             <div className="space-y-3 text-muted-foreground">
-              <p><strong className="text-foreground">Provider:</strong> Scale Surge — SCALE SURGE LIMITED, a company registered in England and Wales under company number 03330540266, whose registered office is at 1 Southwinds, Old Stoke Road, Stoke Charity, Winchester, Hampshire, SO21 3PJ; contact email henrylucas@scalesurge.co.uk.</p>
-              <p><strong className="text-foreground">Client:</strong> the business that accepts this Agreement. The Client's identifying details — including the name of the individual accepting on the Client's behalf, the business name, the business telephone number and the contact email — are those the Client provides through the Provider's onboarding and sign-up process, which details form part of this Agreement.</p>
+              <p><strong className="text-foreground">Provider:</strong> Scale Surge: SCALE SURGE LIMITED, a company registered in England and Wales under company number 03330540266, whose registered office is at 1 Southwinds, Old Stoke Road, Stoke Charity, Winchester, Hampshire, SO21 3PJ; contact email henrylucas@scalesurge.co.uk.</p>
+              <p><strong className="text-foreground">Client:</strong> the business that accepts this Agreement. The Client's identifying details, including the name of the individual accepting on the Client's behalf, the business name, the business telephone number and the contact email, are those the Client provides through the Provider's onboarding and sign-up process, which details form part of this Agreement.</p>
               <p><strong className="text-foreground">Effective Date:</strong> the date the Client accepts this Agreement (by any method described in clause 18) or the date the Service is first activated for the Client, whichever is earlier.</p>
             </div>
           </section>
@@ -169,13 +169,13 @@ export function AgreementPage() {
           </Section>
 
           <Section title="18. Acceptance">
-            <Clause n="18.1">This Agreement is accepted electronically. The Client accepts it by ticking the acceptance box, completing the Provider's onboarding or sign-up form, clicking to confirm acceptance via the trial or payment sign-up link, or by activating or using the Service — whichever happens first. No physical signature is required.</Clause>
+            <Clause n="18.1">This Agreement is accepted electronically. The Client accepts it by ticking the acceptance box, completing the Provider's onboarding or sign-up form, clicking to confirm acceptance via the trial or payment sign-up link, or by activating or using the Service, whichever happens first. No physical signature is required.</Clause>
             <Clause n="18.2">By accepting, the Client confirms that the person accepting is authorised to enter into this Agreement on behalf of the business, and that the Client has read, understood and agreed to this Agreement, including Schedule 1.</Clause>
             <Clause n="18.3">The Provider will keep an electronic record of the Client's acceptance, including the details the Client submitted and the date and time of acceptance. That record is evidence of the Client's agreement to this Agreement.</Clause>
           </Section>
 
           <div className="border-t border-border pt-10">
-            <h2 className="text-xl font-bold mb-6">Schedule 1 — Data Processing Agreement</h2>
+            <h2 className="text-xl font-bold mb-6">Schedule 1: Data Processing Agreement</h2>
             <p className="text-muted-foreground mb-6">This Schedule forms part of the Agreement and applies where the Provider processes Personal Data on behalf of the Client in connection with the Service. In this Schedule the Client is the Controller and the Provider is the Processor.</p>
 
             <div className="space-y-6">

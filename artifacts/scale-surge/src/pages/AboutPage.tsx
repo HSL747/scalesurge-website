@@ -22,7 +22,7 @@ export function AboutPage() {
         <div className="mx-auto grid max-w-7xl gap-14 px-5 py-16 md:grid-cols-[.7fr_1.3fr] md:px-10 md:py-24">
           <div><p className="eyebrow">Why Scale Surge exists</p><h2 className="display-title mt-4 text-4xl md:text-5xl">The Scale Surge story.</h2></div>
           <div className="max-w-3xl space-y-6 text-lg leading-8 text-muted-foreground">
-            <p>We kept seeing the same problem over and over in Hampshire's home service industry. Excellent tradespeople—plumbers, electricians, roofers—were incredibly busy on the tools, but their businesses were not growing as fast as they should.</p>
+            <p>We kept seeing the same problem over and over in Hampshire's home service industry. Excellent tradespeople (plumbers, electricians, roofers) were incredibly busy on the tools, but their businesses were not growing as fast as they should.</p>
             <p>Why? Because when you are under a sink or up a ladder, you cannot answer the phone. And in 2024, a customer who gets voicemail does not leave a message. They just call the next person on Google.</p>
             <blockquote className="border-l-2 border-primary py-2 pl-6 font-semibold text-foreground">“We don’t do tech for the sake of tech. We do what gets your phone ringing and your jobs booked.”</blockquote>
             <p>Scale Surge was built to fix this specific leak in the bucket. We implement practical, no-nonsense automation that runs in the background. It catches the leads you miss, follows up with the quotes you send, and gets you more reviews, all without adding a single minute of admin to your evening.</p>
