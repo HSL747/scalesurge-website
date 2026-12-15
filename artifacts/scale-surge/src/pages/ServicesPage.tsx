@@ -80,11 +80,11 @@ export function ServicesPage() {
         <div className="mx-auto grid max-w-7xl gap-10 px-5 py-16 md:grid-cols-[.75fr_1.25fr] md:px-10 md:py-20">
           <div><p className="eyebrow">A clear start</p><h2 className="display-title mt-4 text-4xl md:text-5xl">Free to try.<br />Simple to keep.</h2></div>
           <div className="max-w-2xl">
-            <p className="text-lg leading-8 text-white/75">Your first month is free. No card required. At the end of the trial, you will receive a Stripe payment link to continue with a monthly subscription. If you decide it is not for you, you simply do not pay. There is nothing to cancel.</p>
+            <p className="text-lg leading-8 text-white/75">Try the service free for 30 days. You can cancel at any time. To continue with a monthly subscription after the trial, use the Stripe payment link we send you.</p>
             <div className="mt-7 flex flex-wrap gap-x-7 gap-y-3 border-t border-white/20 pt-5 text-sm text-white/75">
-              {["No automatic charges", "No card at sign-up", "Cancel any time"].map((item) => <span key={item} className="flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-primary" />{item}</span>)}
+              {["30-day free trial", "No automatic charges", "Cancel any time"].map((item) => <span key={item} className="flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-primary" />{item}</span>)}
             </div>
-            <div><Link href="/contact" className="mt-8 inline-flex min-h-12 items-center gap-3 rounded bg-primary px-6 font-semibold text-primary-foreground hover:bg-primary/85">Start your free month <ArrowRight className="h-4 w-4" /></Link></div>
+            <div><Link href="/contact" className="mt-8 inline-flex min-h-12 items-center gap-3 rounded bg-primary px-6 font-semibold text-primary-foreground hover:bg-primary/85">Start your 30-day free trial <ArrowRight className="h-4 w-4" /></Link></div>
           </div>
         </div>
       </section>

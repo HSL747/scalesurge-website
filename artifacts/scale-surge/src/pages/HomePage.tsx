@@ -9,7 +9,7 @@ const faqs = [
   ["What if I answer?", "It is a normal call. No automated message is sent."],
   ["What happens if they don’t reply?", "One follow-up can be sent after two hours. Customers can reply STOP to opt out of automated messages."],
   ["Do I need an app?", "No. Replies are forwarded to your phone. You respond directly to the customer using their number."],
-  ["What happens after the free month?", "You choose whether to continue with a monthly subscription using a Stripe payment link. There is no automatic trial charge and nothing to cancel if you do not continue."],
+  ["What happens after the 30-day free trial?", "You can cancel at any time. If you choose to continue, you can start a monthly subscription using a Stripe payment link."],
 ];
 
 export function HomePage() {
@@ -22,10 +22,10 @@ export function HomePage() {
             <h1>Missed call = lost work<br /><span>We text back instantly. You get more booked jobs.</span></h1>
             <p className="hero-summary">When a customer cannot reach you, they may try another business. Scale Surge sends a useful text, invites them to leave their enquiry, then forwards their reply to your phone.</p>
             <div className="hero-actions">
-              <Link href="/contact" className="surge-button" data-testid="link-home-start">Try your first month free <ArrowRight size={17} /></Link>
+              <Link href="/contact" className="surge-button" data-testid="link-home-start">Start your 30-day free trial <ArrowRight size={17} /></Link>
               <a href="#how-it-works" className="surge-text-link" onClick={(event) => { event.preventDefault(); document.getElementById("how-it-works")?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }} data-testid="link-home-demo">See it in action <ArrowRight size={16} /></a>
             </div>
-            <div className="hero-assurances"><span><Check size={16} /> Keep your number</span><span><Check size={16} /> No card required</span></div>
+            <div className="hero-assurances"><span><Check size={16} /> Keep your number</span><span><Check size={16} /> 30-day free trial, cancel any time</span></div>
           </div>
           <CallFlowVisual />
         </div>
@@ -75,7 +75,7 @@ export function HomePage() {
 
       <section className="surge-faq"><div className="surge-container faq-layout"><div><p className="surge-kicker">The essentials</p><h2>Before you start.</h2><Link href="/contact" className="surge-text-link" data-testid="link-home-question">Ask us a question <ArrowRight size={16} /></Link></div><div>{faqs.map(([question, answer]) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><p>{answer}</p></details>)}</div></div></section>
 
-      <section className="surge-cta"><div className="surge-container"><div><p className="surge-kicker">Start simple</p><h2>Let’s put it to work.</h2><p>First month free in exchange for honest feedback and a testimonial.</p></div><Link href="/contact" className="surge-button" data-testid="link-home-final-cta">Talk through your setup <ArrowRight size={17} /></Link></div></section>
+      <section className="surge-cta"><div className="surge-container"><div><p className="surge-kicker">Start simple</p><h2>Let’s put it to work.</h2><p>Try it free for 30 days. Cancel any time.</p></div><Link href="/contact" className="surge-button" data-testid="link-home-final-cta">Talk through your setup <ArrowRight size={17} /></Link></div></section>
     </div>
   );
 }
