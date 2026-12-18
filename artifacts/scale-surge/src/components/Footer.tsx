@@ -45,9 +45,10 @@ export function Footer() {
             </div>
           </div>
         </div>
-        <div className="flex flex-col justify-between gap-3 pt-6 text-xs text-white/55 sm:flex-row">
-          <p>© {new Date().getFullYear()} Scale Surge Limited. All rights reserved.</p>
-          <p>Built for Hampshire trades.</p>
+        <div className="pt-6 text-sm leading-6 text-white/65">
+          <p>
+            © 2026 Scale Surge Limited. Registered in England and Wales, company number 17234030. Registered office: 1 Southwinds, Old Stoke Road, Stoke Charity, Winchester, Hampshire, SO21 3PJ.
+          </p>
         </div>
       </div>
     </footer>
