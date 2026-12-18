@@ -1,3 +1,5 @@
+import { Link } from "wouter";
+
 export function AgreementPage() {
   return (
     <div className="flex flex-col w-full pb-24">
@@ -5,7 +7,7 @@ export function AgreementPage() {
         <div className="mx-auto max-w-3xl">
           <p className="eyebrow mb-4">Scale Surge · Service terms</p>
           <h1 className="display-title mb-5 text-4xl md:text-6xl">Client Services Agreement</h1>
-          <p className="text-sm text-muted-foreground">Free Trial and Monthly Subscription · Version 1 – 21/06/2026</p>
+          <p className="text-sm text-muted-foreground">Free Trial and Monthly Subscription · Version 2 · 18/12/2026</p>
         </div>
       </div>
 
@@ -19,7 +21,7 @@ export function AgreementPage() {
           <section>
             <h2 className="text-xl font-bold mb-4 pb-2 border-b border-border">Parties</h2>
             <div className="space-y-3 text-muted-foreground">
-              <p><strong className="text-foreground">Provider:</strong> Scale Surge: SCALE SURGE LIMITED, a company registered in England and Wales under company number 03330540266, whose registered office is at 1 Southwinds, Old Stoke Road, Stoke Charity, Winchester, Hampshire, SO21 3PJ; contact email henrylucas@scalesurge.co.uk.</p>
+              <p><strong className="text-foreground">Provider:</strong> SCALE SURGE LIMITED (trading as Scale Surge), a company registered in England and Wales under company number 17234030, whose registered office is at 1 Southwinds, Old Stoke Road, Stoke Charity, Winchester, Hampshire, SO21 3PJ; contact email henrylucas@scalesurge.co.uk.</p>
               <p><strong className="text-foreground">Client:</strong> the business that accepts this Agreement. The Client's identifying details, including the name of the individual accepting on the Client's behalf, the business name, the business telephone number and the contact email, are those the Client provides through the Provider's onboarding and sign-up process, which details form part of this Agreement.</p>
               <p><strong className="text-foreground">Effective Date:</strong> the date the Client accepts this Agreement (by any method described in clause 18) or the date the Service is first activated for the Client, whichever is earlier.</p>
             </div>
@@ -45,10 +47,10 @@ export function AgreementPage() {
 
           <Section title="2. The Service">
             <Clause n="2.1" title="Missed-Call Service.">
-              Where a Lead calls the Client's business telephone number and the call is not answered, the Service automatically sends the Lead a text message (using the Client Content) apologising for the missed call and inviting the Lead to reply by message. If the Lead replies, that reply is forwarded to the Client, who can then respond directly to the Lead using the Lead's own number. If the Lead does not reply, the Service may send one follow-up message after approximately two hours. All missed calls and related data (including Lead responses and timestamps) are logged by the Service.
+              Where a Lead calls the Client's business telephone number and the call is not answered, the Service automatically sends the Lead a text message (using the Client Content) apologising for the missed call and inviting the Lead to reply by message. If the Lead replies, that reply is forwarded to the Client, who can then respond directly to the Lead using the Lead's own number. If the Lead does not reply, the Service may send one follow-up message after approximately two (2) hours. All such missed calls, Lead responses and associated timestamps are logged in a database operated by or on behalf of the Provider.
             </Clause>
             <Clause n="2.2" title="Review Service.">
-              The Review Service is intended for use only with the Client's own existing customers. Where the Client sends a Customer Number to the Twilio Number, the Service automatically sends that number a single message (using the Client Content) requesting a review of the Client's business and containing a link to the relevant review page. Each review message identifies the Client's business as the sender and includes an opt-out (STOP) instruction. The Service will not send a review request to any number that has previously opted out.
+              The Review Service is intended for use only with the Client's own existing customers. Where the Client sends a Customer Number to the Twilio Number, the Service automatically sends that number a single message (using the Client Content) requesting a review of the Client's business and containing a link to the relevant review page. Each review message identifies the Client's business as the sender and includes an opt-out (STOP) instruction. The Service will not send a review request to any number that has previously opted out or been blacklisted, and will not send more than one review request to the same number.
             </Clause>
             <Clause n="2.3" title="Opt-out (STOP).">
               Any recipient may opt out of automated messages at any time by replying "STOP". A recipient who has opted out will be suppressed and will not receive any further automated messages through the Service, including review requests. The Client must not attempt to circumvent, override or re-enable messaging to any recipient who has opted out.
@@ -73,7 +75,7 @@ export function AgreementPage() {
 
           <Section title="4. Paid Subscription">
             <Clause n="4.1">If the Client wishes to continue using the Service after the Free Trial, the Client may take out a monthly Subscription by completing payment via the Stripe payment link provided by the Provider.</Clause>
-            <Clause n="4.2">The Subscription fee is £49 per month, plus VAT where applicable.</Clause>
+            <Clause n="4.2">The Subscription fee is £29.00 per month, plus VAT where applicable.</Clause>
             <Clause n="4.3" title="Recurring payment.">Once the Client takes out a Subscription, the monthly Fee is charged automatically in advance on a recurring basis until the Subscription is cancelled. By taking out the Subscription the Client authorises these recurring charges.</Clause>
             <Clause n="4.4" title="Cancellation.">The Client may cancel the Subscription at any time by cancelling via Stripe, or notifying the Provider by email at henrylucas@scalesurge.co.uk. Cancellation takes effect at the end of the then-current paid month. The Service continues until the end of that paid period. Fees already paid are non-refundable and the Provider does not refund part-months.</Clause>
             <Clause n="4.5" title="Price changes.">The Provider may change the Subscription fee on at least 30 days' written notice (by email). If the Client does not wish to accept the new fee, the Client may cancel before it takes effect.</Clause>
@@ -115,6 +117,13 @@ export function AgreementPage() {
           <Section title="10. Data Protection">
             <Clause n="10.1">In relation to the Personal Data processed through the Service (including the telephone numbers and message content of Leads and customers), the Client is the Controller and the Provider is the Processor.</Clause>
             <Clause n="10.2">Each party shall comply with its obligations under the Data Protection Legislation. The data processing terms in Schedule 1 (Data Processing Agreement) apply to and form part of this Agreement.</Clause>
+            <Clause n="10.3">
+              Separately from clause 10.1, the Provider acts as a Controller of the business contact details of the Client and the individuals acting on its behalf (such as names, telephone numbers, email addresses and billing records), which it uses to administer this Agreement. The Provider's privacy notice, available at{" "}
+              <Link href="/privacy" className="underline underline-offset-4 hover:opacity-80">
+                https://scalesurge.co.uk/#/privacy
+              </Link>
+              , explains how it handles that information.
+            </Clause>
           </Section>
 
           <Section title="11. Intellectual Property">
@@ -197,16 +206,17 @@ export function AgreementPage() {
                   <li>process the Personal Data only on the Client's documented instructions (including those set out in the Agreement), unless required to do otherwise by law;</li>
                   <li>ensure that persons authorised to process the Personal Data are bound by confidentiality;</li>
                   <li>implement appropriate technical and organisational measures to protect the Personal Data against unauthorised or unlawful processing and against accidental loss, destruction or damage;</li>
-                  <li>assist the Client, so far as reasonably possible, in responding to Data Subject requests and in meeting its obligations regarding security, breach notification and consultation with the regulator;</li>
-                  <li>notify the Client without undue delay on becoming aware of a personal data breach affecting the Client's Personal Data; and</li>
-                  <li>make available information reasonably necessary to demonstrate compliance with this Schedule.</li>
+                  <li>assist the Client, so far as reasonably possible, in responding to Data Subject requests and in meeting its obligations regarding security, breach notification, data protection impact assessments and consultation with the regulator;</li>
+                  <li>notify the Client without undue delay on becoming aware of a personal data breach affecting the Client's Personal Data;</li>
+                  <li>make available to the Client all information necessary to demonstrate compliance with this Schedule and Article 28 of the UK GDPR, and allow for and contribute to audits, including inspections, conducted by the Client or an auditor mandated by the Client, on reasonable prior written notice, no more than once in any 12-month period (save following a personal data breach), and at the Client's cost; and</li>
+                  <li>immediately inform the Client if, in its opinion, an instruction from the Client infringes the Data Protection Legislation.</li>
                 </ul>
               </ScheduleItem>
               <ScheduleItem letter="F" title="Deletion and return">
                 On termination of the Agreement, the Provider shall, at the Client's choice, delete or return the Personal Data, and delete existing copies, unless legally required to retain them. Where the Client makes no election within a reasonable period, the Provider may delete the Personal Data.
               </ScheduleItem>
               <ScheduleItem letter="G" title="Sub-processors">
-                The Client authorises the Provider to engage the following sub-processors to provide the Service: Twilio (messaging and call forwarding); the Provider's hosting provider (currently Railway); and the Provider's database provider (currently Neon / PostgreSQL). The Provider remains responsible for its sub-processors' performance and will inform the Client of any intended material change, giving the Client the opportunity to object.
+                The Client authorises the Provider to engage the following sub-processors to provide the Service: Twilio (messaging and call forwarding); the Provider's hosting provider (currently Railway); and the Provider's database provider (currently Neon / PostgreSQL). The Provider shall engage each sub-processor on written terms that impose data protection obligations no less protective than those in this Schedule, remains responsible for its sub-processors' performance, and will inform the Client of any intended material change, giving the Client the opportunity to object.
               </ScheduleItem>
               <ScheduleItem letter="H" title="International transfers">
                 Where Personal Data is transferred outside the UK by a sub-processor, the Provider shall ensure an appropriate transfer mechanism recognised under the Data Protection Legislation (such as the UK International Data Transfer Agreement or Addendum) is in place.

@@ -30,9 +30,8 @@ export function Footer() {
             <div className="mt-5 flex flex-col items-start gap-3 text-sm text-white/75">
               <Link href="/about" className="hover:text-white">About Scale Surge</Link>
               <Link href="/contact" className="hover:text-white">Contact</Link>
-              <a href="https://app.termly.io/policy-viewer/policy.html?policyUUID=6e25044b-7ace-4d25-8df9-d6c082d02cc8" target="_blank" rel="noopener noreferrer" className="hover:text-white">Privacy policy</a>
-              <a href="https://app.termly.io/policy-viewer/policy.html?policyUUID=408eb457-4a75-424e-9313-59a9d8e8884b" target="_blank" rel="noopener noreferrer" className="hover:text-white">Terms of service</a>
-              <a href="https://app.termly.io/policy-viewer/policy.html?policyUUID=0c482b6a-de91-4ceb-bb23-d9ef088615a9" target="_blank" rel="noopener noreferrer" className="hover:text-white">Disclaimer</a>
+              <Link href="/privacy" className="hover:text-white">Privacy notice</Link>
+              <Link href="/terms" className="hover:text-white">Website terms of use</Link>
             </div>
           </div>
           <div>

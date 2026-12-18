@@ -13,6 +13,8 @@ import { ServicesPage } from "@/pages/ServicesPage";
 import { AboutPage } from "@/pages/AboutPage";
 import { ContactPage } from "@/pages/ContactPage";
 import { AgreementPage } from "@/pages/AgreementPage";
+import { PrivacyPage } from "@/pages/PrivacyPage";
+import { TermsPage } from "@/pages/TermsPage";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +28,8 @@ function Router() {
           <Route path="/services" component={ServicesPage} />
           <Route path="/about" component={AboutPage} />
           <Route path="/contact" component={ContactPage} />
+          <Route path="/privacy" component={PrivacyPage} />
+          <Route path="/terms" component={TermsPage} />
           <Route path="/agreement" component={AgreementPage} />
           <Route component={NotFound} />
         </Switch>
