@@ -36,7 +36,6 @@ export function PrivacyPage() {
                     0333 0540 266
                   </a>
                 </li>
-                <li>ICO registration number: [add once the data protection fee is paid]</li>
               </ul>
               <p>
                 Our services are for businesses. We do not sell personal information, and we do not make decisions about people by automated means alone.
